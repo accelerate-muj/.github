@@ -1,0 +1,105 @@
+name: Project proposal (Article XIII)
+description: Propose a new open-source project for official Club backing.
+title: "[Proposal] "
+labels: ["project-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This template mirrors the required contents of a project proposal under **Article XIII.2** of the Constitution.
+
+        The Project Director and Technical Director will review within 14 days of submission and place a recommended proposal before the Executive Board for formal backing (Article XIII.3).
+
+        Any Club member may propose. Non-members may propose in collaboration with a Club member who acts as internal sponsor.
+  - type: input
+    id: title
+    attributes:
+      label: Project name
+      description: A concise, descriptive name.
+    validations:
+      required: true
+  - type: input
+    id: proposer
+    attributes:
+      label: Proposer(s)
+      description: GitHub handles. If proposer is non-member, name the internal Club-member sponsor.
+      placeholder: e.g. @theqmlguy, @shashwat-deep (internal sponsor)
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 1 · Problem addressed and proposed solution (Article XIII.2(a))
+      description: A clear statement of the problem you're solving and how you propose to solve it.
+    validations:
+      required: true
+  - type: textarea
+    id: public-benefit
+    attributes:
+      label: 2 · Intended public benefit or community served (Article XIII.2(b))
+      description: Who benefits from this project's existence, and how?
+    validations:
+      required: true
+  - type: textarea
+    id: architecture
+    attributes:
+      label: 3 · Preliminary technical architecture (Article XIII.2(c))
+      description: Rough component design, tooling, infrastructure, and collaborators required.
+    validations:
+      required: true
+  - type: textarea
+    id: accessibility
+    attributes:
+      label: 4 · Accessibility-and-inclusion assessment (Article XIII.2(d))
+      description: What barriers to accessibility do you anticipate, and how will you address them? Reference WCAG 2.1 where applicable.
+    validations:
+      required: true
+  - type: dropdown
+    id: license-preference
+    attributes:
+      label: 5 · Preferred open-source licence (Article XIII.2(e))
+      description: Subject to final determination by the Technical Director per Article XIV.
+      options:
+        - MIT
+        - BSD-2-Clause
+        - BSD-3-Clause
+        - Apache-2.0
+        - GPL-3.0-or-later
+        - AGPL-3.0-or-later
+        - LGPL-3.0-or-later
+        - CC-BY-4.0
+        - CC-BY-SA-4.0
+        - CC0-1.0
+        - CERN-OHL-P-2.0
+        - CERN-OHL-W-2.0
+        - CERN-OHL-S-2.0
+        - Not sure — Technical Director please advise
+    validations:
+      required: true
+  - type: textarea
+    id: timeline
+    attributes:
+      label: 6 · Realistic project timeline (Article XIII.2(f))
+      description: Milestones with dates. Prefer honest under-commits over ambitious over-commits.
+    validations:
+      required: true
+  - type: textarea
+    id: prior-art
+    attributes:
+      label: 7 · Prior art or upstream projects to consider (Article XIII.2(g))
+      description: Existing upstream projects that could be contributed to instead of re-implementing. If none, say so.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I have read Article XIII and Article XIV of the [Constitution](../blob/main/CONSTITUTION.md).
+          required: true
+        - label: This project is aligned with the Club's open-source and non-competitive ethos (Article I).
+          required: true
+        - label: I understand that if backed, the project will be hosted on a Club-owned repo per Article VIII.3(a) and that ownership vests with the Club, not with me personally.
+          required: true
+        - label: I have read the [Code of Conduct](../blob/main/CODE_OF_CONDUCT.md).
+          required: true

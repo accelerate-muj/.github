@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question (Discussions)
+    url: https://github.com/accelerate-muj/.github/discussions
+    about: For open-ended questions, ideas, or "how do I…" queries, please use Discussions.
+  - name: Report a security vulnerability
+    url: https://github.com/accelerate-muj/.github/security/advisories/new
+    about: Do NOT open a public issue for security disclosures. Use the private advisory flow.
+  - name: Reach the Executive Board directly
+    url: mailto:theqmlguy@gmail.com
+    about: For Code of Conduct concerns, governance questions, or sensitive matters.
