@@ -38,6 +38,9 @@ As of 2026-07-07:
 | Deputy Treasurer | _vacant_ |
 | Project Director | [@TheQMLGuy](https://github.com/TheQMLGuy) |
 | Technical Director | _vacant_ |
+| Founders | _to be added_ |
+
+Founders are a separate ratification-signatory designation under Article XX, not a ninth Executive Board office — up to three signature slots ("Founder 1/2/3") appear in the Constitution's ratification page distinct from the officer signatures.
 
 Both current officers also hold the organization's Owner role — see [`SETUP_LOG.md`](SETUP_LOG.md) for why Owner is permanently capped at exactly these two offices rather than all eight.
 
