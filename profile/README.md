@@ -20,7 +20,7 @@ A collaborative, non-competitive community that ships and maintains open-source 
 
 ## Reach us
 
-- Email: `theqmlguy@gmail.com` · `deepshashwat@gmail.com`
+- Email: `accelerate.muj@gmail.com`
 - Instagram: [@accelerate.muj](https://instagram.com/accelerate.muj)
 
 ## Pinned reads
