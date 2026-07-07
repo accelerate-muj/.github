@@ -156,6 +156,22 @@ All decisions in both tables above except #41 (deliberately left as no-change) w
 
 This file itself was updated via PR rather than a direct push to `main`, because decision #34 (branch protection, enforced for admins) now blocks direct pushes to `main` on this repo — including for Owners. A second Executive Board member's approval is needed to merge this entry.
 
+### Reviewed and confirmed not applicable
+
+Checked so nothing is silently skipped — none of these needed a decision:
+
+| Area | Finding |
+|---|---|
+| Verified & approved domains | Org doesn't own a custom domain yet (`is_verified: false`); revisit once `website` has a real domain. |
+| GitHub Copilot (org-level) | 0 seats, unconfigured, `plan_type: business` shown but nothing purchased — paid per-seat feature, not relevant to a volunteer club's free-tier org. |
+| SSH certificate authorities | Enterprise Cloud-only feature; not available on this Free-plan org. |
+| SAML single sign-on | Enterprise Cloud-only feature; not available on this Free-plan org. |
+| Self-hosted Actions runners | None configured (`total_count: 0`) — nothing to secure/restrict yet. |
+| Custom repository properties | None defined — newer GitHub feature, no current use case for a 4-repo org. |
+| Org webhooks | Could not fully audit — the authenticated token lacks the `admin:org_hook` scope, and granting it requires an interactive `gh auth refresh`. No evidence of any webhook-dependent integration in use; revisit if one is ever added. |
+| GitHub Packages | No org-level policy beyond what's already covered by repo/team permissions; nothing to configure until a package is actually published. |
+| Audit log retention | Free-plan orgs have limited audit log retention/export — **do not rely on GitHub's own audit log** to satisfy Article II §2.3(b)'s 5-year minutes-retention requirement. That requirement is actually met by this file plus the private `records` repo's git history, both of which persist independent of GitHub's audit log window. |
+
 
 
 ```markdown
