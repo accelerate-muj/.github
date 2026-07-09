@@ -38,11 +38,11 @@ As of 2026-07-10:
 | Deputy Treasurer | _vacant_ |
 | Project Director | [@TheQMLGuy](https://github.com/TheQMLGuy) |
 | Technical Director | _vacant_ |
-| Founder 1 | Vidha Singh Chauhan |
+| Founder 1 | Vidha Singh Chauhan ([@Vidhaaaaaa](https://github.com/Vidhaaaaaa)) |
 | Founder 2 | Bhoomi Tiwari |
 | Founder 3 | Aadrika |
 
-Founders are a separate ratification-signatory designation under Article XX, not a ninth Executive Board office — the three signature slots above ("Founder 1/2/3") appear in the Constitution's ratification page distinct from the officer signatures. Listed by name rather than GitHub handle for now — link to their profiles here if/when they're added as GitHub org members.
+Founders are a separate ratification-signatory designation under Article XX, not a ninth Executive Board office — the three signature slots above ("Founder 1/2/3") appear in the Constitution's ratification page distinct from the officer signatures. Founder 2 and 3 are listed by name only for now — add their GitHub handles here once known.
 
 Both current officers also hold the organization's Owner role — see [`SETUP_LOG.md`](SETUP_LOG.md) for why Owner is permanently capped at exactly these two offices rather than all eight.
 
