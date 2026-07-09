@@ -201,6 +201,20 @@ Checked so nothing is silently skipped — none of these needed a decision:
 
 All decisions #48–54 applied and verified live, or (for #53/54) committed to `GOVERNANCE.md` as documentation. PR #1 merged with complete content; the #52/#53 username mistake was caught and corrected afterward with a direct push to `main`, consistent with this session's "verify against the live/authoritative source, don't assume" standard.
 
+### Full-organization re-audit — user asked directly: "is there anything we have not decided?"
+
+Re-pulled every org setting, all 4 repos' full config, all 5 teams' members and repo grants, and org membership, comparing against this log line-by-line rather than trusting the log's own claims. Found two real gaps and three previously-unknown open issues:
+
+| # | Finding | Resolution |
+|---|---|---|
+| 55 | **Decision #36 (SHA-pinning) was logged as "enabled" but never actually applied** — the API call was never made after the user agreed to it; `sha_pinning_required` was still `false`. Root cause: `PUT /orgs/{org}/actions/permissions` requires re-sending the *entire* permissions object each time, and the field was simply omitted from the payload. | Applied properly this time (`sha_pinning_required: true`, verified via GET). This is exactly the "documented ≠ applied" failure mode this log exists to catch — it should have been caught sooner by this same log's own standards. |
+| 56 | Three **open issues** existed on `.github` that weren't in this log at all: #2 "Revise Constitution by removing signature section," #3 "Update contact email for President in Code of Conduct," #4 "Update contact email for vulnerability reports" — all filed by the user on 2026-07-09, all still open. #3 and #4 turned out to be the *same* President/personal-email mistake as the profile README fix (decision #40), just in `CODE_OF_CONDUCT.md` and `SECURITY.md`, which hadn't been checked. #2's target section was confirmed to be entirely unfilled template blanks (no real names/dates) before removing it — nothing signed was erased. | All three fixed and closed via direct commits to `main` (`Fixes #2`/`#3`/`#4`): both files now point to `accelerate.muj@gmail.com` instead of `theqmlguy@gmail.com` (President)`; `CONSTITUTION.md`'s empty signature block replaced with a pointer to `GOVERNANCE.md`'s officer table and a note that the PDF/physical instrument is the authoritative signed record. |
+| 57 | **Billing anomaly, not fixed**: `plan.filled_seats` reads `6`, but actual membership is 3 active + 1 pending invitation = 4. Not a setting we control or that maps to any decision in this log — flagged for awareness only. Free-plan orgs don't bill per seat in a way this would affect, but worth a support ticket if it looks wrong on an eventual plan upgrade. | No action taken. |
+
+**Confirmed still-genuinely-outstanding** (nothing new found beyond what was already known): secret-scanning validity checks on the 3 public repos, and the OAuth-app / fine-grained-PAT policies — all three remain UI-only, no API path found despite repeated attempts across sessions.
+
+**Everything else re-verified as matching this log exactly**: org settings (base permission, 2FA, creation rights, deletion/visibility restrictions), all 4 repos' security settings and branch protection state, all 5 teams' membership and repo grants (Founders correctly has none; Sahil-Jayasingh's Core Committee access is exactly what the matrix specifies; General Members and JWT correctly empty).
+
 ---
 
 ## Template for future entries
