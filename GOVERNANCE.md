@@ -24,6 +24,28 @@ Four tiers in ascending order of responsibility:
 - **Project Director** — portfolio of Club projects, resource allocation, project proposal evaluation
 - **Technical Director** — senior technical authority; coding standards; licence selection; accessibility
 
+## Current officers
+
+As of 2026-07-10:
+
+| Office | Holder |
+|---|---|
+| President | [@shashwat-deep](https://github.com/shashwat-deep) |
+| Vice President | _vacant_ |
+| General Secretary | [@06pratyush](https://github.com/06pratyush) _(invitation pending)_ |
+| Deputy Secretary | _vacant_ |
+| Treasurer | _vacant_ |
+| Deputy Treasurer | _vacant_ |
+| Project Director | [@TheQMLGuy](https://github.com/TheQMLGuy) |
+| Technical Director | _vacant_ |
+| Founder 1 | Vidha Singh Chauhan |
+| Founder 2 | Bhoomi Tiwari |
+| Founder 3 | Aadrika |
+
+Founders are a separate ratification-signatory designation under Article XX, not a ninth Executive Board office — the three signature slots above ("Founder 1/2/3") appear in the Constitution's ratification page distinct from the officer signatures. Listed by name rather than GitHub handle for now — link to their profiles here if/when they're added as GitHub org members.
+
+Both current officers also hold the organization's Owner role — see [`SETUP_LOG.md`](SETUP_LOG.md) for why Owner is permanently capped at exactly these two offices rather than all eight.
+
 ## The Faculty Coordinator (Article VI.1)
 
 A serving member of teaching faculty appointed by the Directorate of Student Welfare. Holds institutional-veto power (jointly with the President and Vice President) and emergency-suspension power. Serves as an ex-officio non-voting participant in Board meetings.
