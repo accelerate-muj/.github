@@ -1199,28 +1199,3 @@ This Constitution, having been drafted by the Founding Executive Board of Accele
 the Faculty Coordinator, and placed before the Directorate of Student Welfare of the University for
 institutional approval, is hereby adopted as the binding governance instrument of the Club, effective
 from the date of ratification below.
-
-## Signed, Sealed, and Adopted
-
-________________________ ________________________
-Founder 1, Accelerate Founder 2, Accelerate
-Date: ___________________ Date: ___________________
-________________________ ________________________
-Founder 3, Accelerate President, Accelerate
-Date: ___________________ Date: ___________________
-________________________ ________________________
-General Secretary, Accelerate Treasurer, Accelerate
-Date: ___________________ Date: ___________________
-________________________ ________________________
-Project Director, Accelerate Deputy Secretary, Accelerate
-Date: ___________________ Date: ___________________
-________________________ ________________________
-Deputy Treasurer, Accelerate Faculty Coordinator
-Date: ___________________ Date: ___________________
-________________________
-Directorate of Student Welfare (Seal)
-Date: ___________________
-
----
-
-**-- END OF CONSTITUTION --**
