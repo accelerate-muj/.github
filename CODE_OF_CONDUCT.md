@@ -63,7 +63,7 @@ representative at an online or offline event.
 Instances of abusive, harassing, or otherwise unacceptable behaviour may be
 reported to the Executive Board and/or the Faculty Coordinator at:
 
-* **Email**: `theqmlguy@gmail.com` (President) — for general reports
+* **Email**: `deepshashwat@gmail.com` (President) — for general reports
 * **Confidential channel**: any Executive Board officer (see [`GOVERNANCE.md`](GOVERNANCE.md))
 * **Faculty Coordinator**: contact via the Directorate of Student Welfare
 * **Anti-ragging**: the [National Anti-Ragging Helpline](https://antiragging.in) — 1800-180-5522 (24×7) — for ragging-specific incidents
