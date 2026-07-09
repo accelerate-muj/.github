@@ -1200,27 +1200,4 @@ the Faculty Coordinator, and placed before the Directorate of Student Welfare of
 institutional approval, is hereby adopted as the binding governance instrument of the Club, effective
 from the date of ratification below.
 
-## Signed, Sealed, and Adopted
-
-________________________ ________________________
-Founder 1, Accelerate Founder 2, Accelerate
-Date: ___________________ Date: ___________________
-________________________ ________________________
-Founder 3, Accelerate President, Accelerate
-Date: ___________________ Date: ___________________
-________________________ ________________________
-General Secretary, Accelerate Treasurer, Accelerate
-Date: ___________________ Date: ___________________
-________________________ ________________________
-Project Director, Accelerate Deputy Secretary, Accelerate
-Date: ___________________ Date: ___________________
-________________________ ________________________
-Deputy Treasurer, Accelerate Faculty Coordinator
-Date: ___________________ Date: ___________________
-________________________
-Directorate of Student Welfare (Seal)
-Date: ___________________
-
----
-
-**-- END OF CONSTITUTION --**
+This markdown mirror tracks ratification status in [`GOVERNANCE.md`](GOVERNANCE.md)'s "Current officers" table rather than in a static signature block — see that file for who currently holds each office. The original signed instrument (per Article XX, physical/institutional ratification) remains the authoritative record with the University; [`governance/CONSTITUTION_v1.pdf`](governance/CONSTITUTION_v1.pdf) is its digital copy.
