@@ -92,7 +92,7 @@ Verified before enforcement: `GET /orgs/accelerate-muj/members?filter=2fa_disabl
 
 ## 2026-07-07 — Settings audit and reconciliation session
 
-**Participants**: TheQMLGuy (President/Owner), via Claude Code with `gh` CLI, decisions made interactively and confirmed one-by-one rather than pre-decided in batch.
+**Participants**: TheQMLGuy (Project Director/Owner), via Claude Code with `gh` CLI, decisions made interactively and confirmed one-by-one rather than pre-decided in batch.
 
 ### Baseline observation
 
@@ -108,7 +108,7 @@ Also newly confirmed: base permission `read` (2026-07-06 decision #6) applies to
 
 | # | Decision | Rationale |
 |---|---|---|
-| 25 | Owner role permanently tied to **President + Project Director** offices (currently `TheQMLGuy`, `shashwat-deep` — office mapping to be confirmed once officers are formally elected) | User: "the owners (president and project director are the ones with every permission)". Caps Owner at 2 regardless of Executive Board size (8 offices), so no single office-bearer outside these two can delete the org, remove a person, or bypass any other setting in this log. |
+| 25 | Owner role permanently tied to **President + Project Director** offices — office mapping confirmed at decision #47 as **President = `shashwat-deep`**, **Project Director = `TheQMLGuy`** | User: "the owners (president and project director are the ones with every permission)". Caps Owner at 2 regardless of Executive Board size (8 offices), so no single office-bearer outside these two can delete the org, remove a person, or bypass any other setting in this log. |
 | 26 | Base permission changed `read` → **`none`** | The only way to keep `records` actually confidential rather than confidential-by-description, now that base permission is confirmed to apply to private repos too. All access now comes from explicit team grants (#27). |
 | 27 | Team → repo access matrix set explicitly: Executive Board = **Admin** on all 4 repos (incl. `records`); Core Committee = **Write** on the 3 public repos; Junior Working Team = **Write** on the 3 public repos; General Members = **no explicit grant** | Executive Board gets full operational control without needing the Owner bit. Core Committee/JWT get Write per Article VIII §8.3's explicit "write access" language for successor-maintainers — **not** Admin, correcting the 2026-07-06 intent of Admin for Core Committee (user confirmed: Core Committee are "maintainers and coders," not repo-settings administrators). General Members get no grant — they are assigned contributors ("working on projects assigned to them... aren't the maintainers," per user), and contribute via fork+PR, which needs no grant on a public repo. This also corrects the 2026-07-06 intent of Triage for General Members. |
 | 28 | Executive Board team membership must also be added as **team maintainer** (not just member) on Core Committee, Junior Working Team, and General Members teams | User: Executive Board are "the ones that have permission to add stuff" — i.e., add newly recruited/promoted people to lower-tier teams, matching Article IV's Executive-Board-driven recruitment process. GitHub has no "inherit maintainer status" mechanism between teams — **this must be a manual checklist step every time a new Executive Board member is added**, not a one-time setting. `shashwat-deep` added as maintainer to `core-committee`, `junior-working-team`, `general-members` this session (was maintainer of `executive-board` only). |
@@ -176,7 +176,7 @@ Checked so nothing is silently skipped — none of these needed a decision:
 
 ## 2026-07-10 — Re-audit, Founders team, and unblocking active setup
 
-**Participants**: TheQMLGuy (Project Director/Owner), via Claude Code with `gh` CLI. Note: the 2026-07-07 entry above mislabeled its own session date — it used the org's creation date plus one day rather than checking the actual current date, so it undercounts how much time had actually passed. Using the verified current date correctly from this entry onward.
+**Participants**: TheQMLGuy (Project Director/Owner), via Claude Code with `gh` CLI. Two corrections to the 2026-07-07 entry above, both now fixed in place there rather than left standing: (1) it mislabeled its own session date — it used the org's creation date plus one day rather than checking the actual current date, so it undercounted how much time had actually passed; (2) its opening line called `TheQMLGuy` "President," and decision #25's parenthetical listed `TheQMLGuy` immediately after "President + Project Director" in a way that implied the same — both wrong. Confirmed at decision #47, and per the user directly: **President = `shashwat-deep`**, **Project Director = `TheQMLGuy`**. The President "has the supreme authority" per the user's own words; Project Director is specifically "everything regarding projects."
 
 ### Baseline observation — re-verified live, not assumed from the prior entry
 
