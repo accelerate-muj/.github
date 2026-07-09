@@ -194,10 +194,11 @@ Checked so nothing is silently skipped — none of these needed a decision:
 | 50 | Founders team: **no repo access granted** (0 repos, matches its current already-correct state) | User confirmed: Founders is a historical/symbolic Article XX ratification designation, not an operational role — anyone who is *also* a current officer already has access through that office. No API action needed; this formalizes the existing state as a deliberate choice. |
 | 51 | TheQMLGuy **not** added to the Founders team | User's explicit call — Founders stays as currently set (`shashwat-deep` only) rather than being expanded by assumption. |
 | 52 | GOVERNANCE.md updated: General Secretary row filled in (`@06pratyush`, marked invitation-pending); Founder 1/2/3 rows **left open** | `shashwat-deep`'s PR comment supplied "Founder 1: Vidhaaaaaa" — this reads as a probable typo (repeated trailing letters) rather than a real name, so it was **not** committed to the governance record as-is. Waiting on confirmation of the actual name (and ideally a GitHub handle, to match the linked-@mention style used for every other entry in this table) before adding it. |
+| 53 | Founder 1/2/3 confirmed by the user directly (not via the PR thread): **Vidha Singh Chauhan**, **Bhoomi Tiwari**, **Aadrika** | "Vidhaaaaaa" in decision #52 was indeed a typo, confirmed — actual name is Vidha Singh Chauhan. Added to `GOVERNANCE.md` as three separate rows (Founder 1/2/3) matching the Constitution's own ratification-page framing, rather than one combined "Founders" cell. Listed by plain name, not linked `@handle`, since none of the three are currently GitHub org members — convert to links if/when they are. |
 
 ### Result
 
-Decisions #48–51 applied and verified live. #52 partially applied (General Secretary added; Founders 1/2/3 intentionally left pending rather than guessed at). PR #1 has not yet been updated with this round's commits as of this log entry — pending the Founder name clarification before finalizing and merging (merging no longer requires a second approval per #48, but the content itself is still incomplete).
+All decisions #48–53 applied and verified live, or (for #53) committed to `GOVERNANCE.md` as documentation. PR #1's content is now complete — merged as part of this session, since it no longer requires a second approval (#48) and nothing is left pending.
 
 ---
 
