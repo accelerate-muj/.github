@@ -172,7 +172,36 @@ Checked so nothing is silently skipped — none of these needed a decision:
 | GitHub Packages | No org-level policy beyond what's already covered by repo/team permissions; nothing to configure until a package is actually published. |
 | Audit log retention | Free-plan orgs have limited audit log retention/export — **do not rely on GitHub's own audit log** to satisfy Article II §2.3(b)'s 5-year minutes-retention requirement. That requirement is actually met by this file plus the private `records` repo's git history, both of which persist independent of GitHub's audit log window. |
 
+---
 
+## 2026-07-10 — Re-audit, Founders team, and unblocking active setup
+
+**Participants**: TheQMLGuy (Project Director/Owner), via Claude Code with `gh` CLI. Note: the 2026-07-07 entry above mislabeled its own session date — it used the org's creation date plus one day rather than checking the actual current date, so it undercounts how much time had actually passed. Using the verified current date correctly from this entry onward.
+
+### Baseline observation — re-verified live, not assumed from the prior entry
+
+- The 4 manual UI steps logged as outstanding on 2026-07-07 are now **3/4 done**: 2FA is required org-wide, member repo deletion is disabled, member repo visibility-change is disabled. **Still outstanding**: secret-scanning validity checks remain disabled on `.github`/`website`/`resources`.
+- The org gained a **third member**, `Sahil-Jayasingh` (role: `member`, not Owner), added to Core Committee — the club's first real recruitment. Verified the access model designed on 2026-07-07 worked correctly with zero manual intervention: they automatically received Write on the 3 public repos and no access to `records`, purely from the team-repo grant already in place.
+- A **new GitHub team, "Founders,"** was created outside this session (not the GOVERNANCE.md table row added on 2026-07-07) — `closed` privacy, one member (`shashwat-deep`), zero repos assigned.
+- [PR #1](https://github.com/accelerate-muj/.github/pull/1) had **not been approved** — `shashwat-deep` left a `COMMENTED` review (not `APPROVED`) with inline feedback on `GOVERNANCE.md` requesting additional names be added, including a General Secretary appointment. This, in practice, was the actual friction behind decision #48 below: with only 2 people capable of reviewing and neither able to approve their own PR, the 1-approval gate was blocking all forward progress, not just this one PR.
+
+### Decisions ratified
+
+| # | Decision | Rationale |
+|---|---|---|
+| 48 | `enforce_admins` disabled on branch protection for `.github`, `website`, `resources` (applied and verified) | User: "remove the require approval to make a commit because we are still setting up things on our own (and then when everything is done turn that on)." Owners (both of whom are repo admins) can now push/merge directly without a second approval. Everything else in the rule stays intact — PR still required, 1 approval still required, force-push and branch-deletion still blocked — for anyone **without** admin permission, meaning Sahil-Jayasingh and future non-owner contributors remain fully covered by Article XIV's review/history-preservation requirements. **This is explicitly temporary** — re-enable `enforce_admins` (`PATCH .../branches/main/protection/enforce_admins` with `enabled: true`, or the equivalent Settings UI toggle) once initial setup is done. |
+| 49 | `06pratyush` (real name Pratyush) invited to the org and to the Executive Board team, role `member` | Fulfills `shashwat-deep`'s PR feedback requesting them as General Secretary. Added via team-scoped invite (`PUT .../teams/executive-board/memberships/06pratyush`), which sends a combined org + team invitation — **state is `pending`** until accepted. Correctly given org role `member`, not `admin` — does not affect the Owner cap of exactly 2 (decision #25/47). |
+| 50 | Founders team: **no repo access granted** (0 repos, matches its current already-correct state) | User confirmed: Founders is a historical/symbolic Article XX ratification designation, not an operational role — anyone who is *also* a current officer already has access through that office. No API action needed; this formalizes the existing state as a deliberate choice. |
+| 51 | TheQMLGuy **not** added to the Founders team | User's explicit call — Founders stays as currently set (`shashwat-deep` only) rather than being expanded by assumption. |
+| 52 | GOVERNANCE.md updated: General Secretary row filled in (`@06pratyush`, marked invitation-pending); Founder 1/2/3 rows **left open** | `shashwat-deep`'s PR comment supplied "Founder 1: Vidhaaaaaa" — this reads as a probable typo (repeated trailing letters) rather than a real name, so it was **not** committed to the governance record as-is. Waiting on confirmation of the actual name (and ideally a GitHub handle, to match the linked-@mention style used for every other entry in this table) before adding it. |
+
+### Result
+
+Decisions #48–51 applied and verified live. #52 partially applied (General Secretary added; Founders 1/2/3 intentionally left pending rather than guessed at). PR #1 has not yet been updated with this round's commits as of this log entry — pending the Founder name clarification before finalizing and merging (merging no longer requires a second approval per #48, but the content itself is still incomplete).
+
+---
+
+## Template for future entries
 
 ```markdown
 ## YYYY-MM-DD — Session title

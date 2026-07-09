@@ -26,13 +26,13 @@ Four tiers in ascending order of responsibility:
 
 ## Current officers
 
-As of 2026-07-07:
+As of 2026-07-10:
 
 | Office | Holder |
 |---|---|
 | President | [@shashwat-deep](https://github.com/shashwat-deep) |
 | Vice President | _vacant_ |
-| General Secretary | _vacant_ |
+| General Secretary | [@06pratyush](https://github.com/06pratyush) _(invitation pending)_ |
 | Deputy Secretary | _vacant_ |
 | Treasurer | _vacant_ |
 | Deputy Treasurer | _vacant_ |
