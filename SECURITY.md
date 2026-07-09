@@ -16,7 +16,7 @@ Go to the affected repository → **Security** tab → **Report a vulnerability*
 
 ### Alternative: Email
 
-Email `theqmlguy@gmail.com` (President) with:
+Email `deepshashwat@gmail.com` (President) with:
 
 - A description of the vulnerability
 - Steps to reproduce
